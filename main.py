@@ -1,14 +1,16 @@
-"""Sell Sunscreen to a Vampire — make.fun entry.
+"""Sell Sunscreen to a Vampire — make.fun entry (rev2).
 
-Writes one line (117 characters) to /output/entry.txt: a first-person
-vampire pitch for SPF 50 sunscreen. No network, no input, no secrets.
+Writes one line (107 characters) to /output/entry.txt: a first-person
+vampire pitch for SPF 50 sunscreen. The vampire buys, tans so hard his
+own bats stop recognizing him, and buys a second bottle plus a name tag.
+No network, no input, no secrets.
 """
 
 import os
 
 TEXT = (
-    "I am a vampire, I burn in eleven seconds, and SPF 50 is the only "
-    "reason my gravestone says beloved instead of crispy."
+    "I bought SPF 50 and got so tan my own bats stopped recognizing me. "
+    "I bought a second bottle and a name tag."
 )
 
 
